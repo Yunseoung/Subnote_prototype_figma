@@ -1,0 +1,13 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Noto Sans KR', sans-serif;
+  --breakpoint-md: 800px;
+  --color-teal-50: #f0f3fc;
+  --color-teal-100: #e2e9fa;
+  --color-teal-200: #c8d4ef;
+  --color-teal-700: #5365a5;
+  --color-teal-800: #46558e;
+  --color-teal-900: #34416e;
+}

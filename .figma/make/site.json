@@ -1,0 +1,10 @@
+{
+  "description": "멘토와 교수진의 피드백을 반영해 기존 앱 화면을 분석하고, 더 세련되고 사용하기 쉬운 UI·UX 개선 방향을 제안합니다.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
